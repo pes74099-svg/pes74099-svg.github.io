@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://orvyn-browser.pages.dev/sitemap.xml
+Sitemap: https://pes74099-svg.github.io/sitemap.xml
