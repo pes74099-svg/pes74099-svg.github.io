@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://orvyn-browser.pages.dev/sitemap.xml

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Шаблон. Перед публикацией:
+  1. Скопируйте файл в sitemap.xml.
+  2. Замените __SITE_URL__ на адрес сайта без слэша, например https://orvyn.example.
+  3. Добавьте в robots.txt строку Sitemap: https://orvyn.example/sitemap.xml.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>__SITE_URL__/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

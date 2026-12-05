@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ORVYN: браузер для Windows</title>
+<meta name="description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
+<meta name="theme-color" content="#141826">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://orvyn-browser.pages.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ORVYN">
+<meta property="og:url" content="https://orvyn-browser.pages.dev/">
+<meta property="og:title" content="ORVYN: браузер для Windows">
+<meta property="og:description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
+<meta property="og:image" content="img/og-orvyn.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Окно браузера ORVYN с новой вкладкой в тёмной теме">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ORVYN: браузер для Windows">
+<meta name="twitter:description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
+<meta name="twitter:image" content="img/og-orvyn.png">
+<meta name="twitter:image:alt" content="Окно браузера ORVYN с новой вкладкой в тёмной теме">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/animations.css">
+<script src="js/animations.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">Перейти к содержимому</a>
+<div class="bar" id="bar" aria-hidden="true" inert><a class="logo" href="#top">ORVYN</a><a class="btn" href="#download" data-dl data-i="btn" tabindex="-1">Скачать для Windows</a></div>
+
+<header class="hero" id="top">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <nav>
+    <a class="logo" href="#top">ORVYN</a>
+    <div class="navr"><a class="dl" href="#download" data-i="nav">Скачать</a><div class="lang" role="group" aria-label="Language" data-aria="lang"><button type="button" data-lang="ru" aria-pressed="true">RU</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><div class="menu"><button type="button" id="menubtn" aria-label="Menu" data-aria="menu" aria-expanded="false" aria-controls="menulist"><i></i><i></i><i></i></button><div class="menulist" id="menulist" hidden><a href="#features" data-i="mf">Возможности</a><a href="#news" data-i="nw">Что нового</a><a href="#download" data-i="nav">Скачать</a><a href="#faq" data-i="fh">Вопросы</a><a href="#legal" data-i="ml">Условия и политика данных</a><hr><a href="https://github.com/pes74099-svg/ORVYN" data-repo="" data-i="gith">GitHub</a><a href="https://github.com/pes74099-svg/ORVYN/issues" data-repo="/issues" data-i="bugs">Сообщить об ошибке</a></div></div></div>
+  </nav>
+  <div class="hero-grid">
+    <div>
+      <h1 class="rise d1" data-i="h1">Новая вкладка, в которой идёт снег</h1>
+      <p class="lead rise d2" data-i="lead">ORVYN: браузер для Windows на Rust и WebView2. Темы, закладки, панель загрузок и каталог пользовательских скриптов.</p>
+      <div class="cta rise d3">
+        <a class="btn" href="#download" data-dl data-i="btn">Скачать для Windows</a>
+        <span class="note" data-i="req">Windows 10 и 11, 64-бит</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="mock rise d4" id="mock" data-theme="dark" role="group" aria-label="Окно браузера ORVYN с новой вкладкой" data-aria="mock">
+        <div class="m-tabs" role="tablist"><span class="m-tab on" role="tab" tabindex="0" aria-selected="true" aria-controls="mpage" data-view="new" data-i="newtab">Новая вкладка</span><span class="m-tab" role="tab" tabindex="0" aria-selected="false" aria-controls="mpage" data-view="page">example.com</span></div>
+        <div class="m-tool"><i class="m-ico"></i><i class="m-ico"></i><i class="m-ico"></i><span class="m-pill" data-i="search">Поиск или адрес сайта</span><i class="m-av"></i></div>
+        <div class="m-page" id="mpage" role="tabpanel">
+          <div class="m-search" data-i="search">Поиск или адрес сайта</div>
+          <div class="m-tiles">
+            <i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i>
+          </div>
+          <div class="m-doc"><b>Example Domain</b><span data-i="doc">Так выглядит обычная страница внутри ORVYN.</span></div>
+        </div>
+      </div>
+      <div class="switch rise d5" role="group" aria-label="Тема окна" data-aria="theme">
+        <button type="button" data-theme="dark" data-i="dark" aria-pressed="true">Тёмная</button>
+        <button type="button" data-theme="light" data-i="light" aria-pressed="false">Светлая</button>
+        <button type="button" data-theme="amoled" aria-pressed="false">AMOLED</button>
+      </div>
+      <div class="toggles rise d6"><button type="button" id="snowbtn" aria-pressed="false" data-i="snow">Снег</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section id="features">
+  <div class="rows">
+    <div class="row">
+      <h2 data-i="r1h">Три темы и два стиля интерфейса</h2>
+      <p data-i="r1p">Тёмная, светлая и AMOLED. Верхняя строка выглядит как в Chrome или как в Firefox, это выбирается в настройках.</p>
+    </div>
+    <div class="row">
+      <h2 data-i="r2h">Каталог скриптов Greasy Fork внутри браузера</h2>
+      <p data-i="r2p">Больше 300 скриптов под рукой. Перед установкой браузер показывает, какие права просит скрипт.</p>
+    </div>
+    <div class="row">
+      <h2 data-i="r3h">Зимний набор</h2>
+      <p data-i="r3p">Снег и частицы на новой вкладке и в верхней строке. Это оформление, оно не мешает странице.</p>
+    </div>
+    <div class="row">
+      <h2 data-i="r4h">Закладки, загрузки и меню правой кнопки</h2>
+      <p data-i="r4p">Полоса закладок, панель загрузок со списком и контекстные меню для страниц, ссылок, картинок и полей ввода.</p>
+    </div>
+    <div class="row">
+      <h2 data-i="r5h">Лёгкий установщик</h2>
+      <p data-i="r5p">Около 10 МБ одним файлом. Страницы показывает Microsoft Edge WebView2, он уже есть в Windows 11 и в большинстве Windows 10.</p>
+    </div>
+  </div>
+</section>
+
+<section id="look">
+  <div class="look-in">
+    <div class="look-head">
+      <div>
+        <h2 data-i="lh">Как выглядит ORVYN</h2>
+        <p data-i="lp">Настоящие окна браузера: одна новая вкладка в трёх темах.</p>
+      </div>
+      <div class="shots" role="group" aria-label="Тема скриншота" data-aria="shottheme">
+        <button type="button" data-shot="dark" aria-pressed="true" aria-controls="shotfig" data-i="dark">Тёмная</button>
+        <button type="button" data-shot="light" aria-pressed="false" aria-controls="shotfig" data-i="light">Светлая</button>
+        <button type="button" data-shot="amoled" aria-pressed="false" aria-controls="shotfig">AMOLED</button>
+      </div>
+    </div>
+    <figure class="shot" id="shotfig">
+      <img id="shotimg" src="img/screens/dark.webp" srcset="img/screens/dark.webp 1400w, img/screens/dark-2x.webp 1920w" sizes="(max-width: 1120px) 92vw, 1080px" width="1400" height="764" alt="Окно ORVYN 1.3.2 с новой вкладкой в тёмной теме" loading="lazy" decoding="async">
+      <figcaption id="shotcap" aria-live="polite">ORVYN 1.3.2, новая вкладка. Тёмная тема.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="news">
+  <div class="news-in">
+    <div>
+      <h2 data-i="nh">Что нового</h2>
+      <p class="news-meta"><span id="newver">1.3.2</span> · <time datetime="2026-12-05" data-i="nd">5 декабря 2026</time></p>
+    </div>
+    <ul class="news-list">
+      <li data-i="n1">Маршруты VPN: Tor, WARP и свой прокси с kill switch.</li>
+      <li data-i="n2">Приватность: командная палитра, GPC и очистка трекинговых параметров.</li>
+      <li data-i="n3">Загрузки: пузырёк Chrome и несколько файлов с сайта по настройке.</li>
+      <li data-i="n4">F11: панель выезжает поверх страницы, подвал загрузок больше не обрезается.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="get" id="download">
+  <div class="get-in">
+    <h2 data-i="gh">Скачать ORVYN</h2>
+    <a class="btn" href="download/OrvynSetup-1.3.2.exe" data-dl id="dl" download data-i="btn">Скачать для Windows</a>
+    <p class="note" id="ver">Версия 1.3.2, около 10 МБ</p>
+    <ol class="steps"><li data-i="s1">Скачайте OrvynSetup-1.3.2.exe кнопкой выше.</li><li data-i="s2">По желанию сверьте SHA-256 командой ниже.</li><li data-i="s3">Запустите установщик.</li></ol>
+
+    <div class="hash">
+      <label for="sha" data-i="hl">Контрольная сумма SHA-256 установщика</label>
+      <div class="hash-box"><code id="sha">ae6e906f92464b1bf779c3c4722081ffc3446a7d771dfce5e8e86530475986a5</code><button type="button" id="copy" data-i="copy" hidden>Скопировать</button></div>
+      <pre>Get-FileHash .\OrvynSetup-1.3.2.exe -Algorithm SHA256</pre>
+    </div>
+
+    <p class="alt-dl"><a id="portable" href="download/ORVYN-1.3.2.zip" download data-i="portable">Портативная сборка (ZIP)</a> <span data-i="portablenote">— распакуйте и запустите ORVYN.exe. В архиве также установщик и исходники.</span></p>
+    <p class="alt-hash"><span data-i="phash">SHA-256 архива</span>: <code id="psha">0a6a888ca1998b3e17657f79423bd3b65b12966d333748bfdedc4b07cfd3c35d</code></p>
+
+    <p class="warn" data-i="warn">Установщик пока не подписан сертификатом издателя, поэтому Windows SmartScreen может показать предупреждение. Сверьте сумму выше с результатом команды: если они совпадают, файл не изменён.</p>
+  </div>
+</section>
+
+<section id="bench" hidden><div class="bench"><h2 data-i="bh">Расход памяти</h2><div id="benchrows"></div><small id="benchnote"></small></div></section>
+<section id="faq"><div class="rows"><div><h2 data-i="fh">Вопросы</h2><div class="faq"><details><summary data-i="q1">На чём работает ORVYN?</summary><p data-i="a1">Страницы показывает Microsoft Edge WebView2, интерфейс и логика браузера написаны на Rust и HTML.</p></details><details><summary data-i="q2">Почему Windows предупреждает при запуске?</summary><p data-i="a2">Установщик пока не подписан сертификатом издателя.</p></details><details><summary data-i="q3">Где хранятся мои данные?</summary><p data-i="a3">Закладки и настройки лежат в папке профиля ORVYN на вашем компьютере.</p></details><details><summary data-i="q4">Как сообщить об ошибке?</summary><p data-i="a4">Откройте обращение в разделе Issues репозитория на GitHub, ссылка внизу страницы.</p></details></div><div class="faq legal" id="legal"><details><summary data-i="t1">Условия использования</summary><p data-i="ta">ORVYN распространяется бесплатно и как есть, без гарантий.</p></details><details><summary data-i="p1">Политика данных</summary><p data-i="pa">Этот сайт не использует cookie и аналитику. Шрифт Onest загружается с этого сайта, без Google Fonts, поэтому страница не отправляет данные третьим лицам. Выбранный язык хранится только в вашем браузере. Сетевую активность самого ORVYN мы сейчас проверяем, подробное описание появится здесь после проверки.</p></details></div></div></div></section>
+</main>
+<footer>
+  <span id="ver2">Версия 1.3.2</span>
+  <span class="fl"><a id="gith" href="https://github.com/pes74099-svg/ORVYN" data-i="gith">GitHub</a><a id="bugs" href="https://github.com/pes74099-svg/ORVYN/issues" data-i="bugs">Сообщить об ошибке</a></span>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

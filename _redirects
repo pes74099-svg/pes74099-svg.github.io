@@ -1,0 +1,3 @@
+# Служебные файлы не отдаём как страницы.
+/README.md / 301
+/sitemap.xml.template /sitemap.xml 301

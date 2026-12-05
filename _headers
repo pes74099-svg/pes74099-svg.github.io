@@ -1,0 +1,52 @@
+# ORVYN, Cloudflare Pages. Положить рядом с index.html.
+# CSS и JS вынесены в файлы, Onest загружается с этого сайта. Стоит строгий CSP.
+# В разметке нет style="...", поэтому style-src-attr не нужен.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), serial=(), accelerometer=(), gyroscope=(), magnetometer=()
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+
+# Страница всегда свежая, чтобы новая версия и хеш появлялись сразу.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# robots.txt — обычный текст, CSP ему не нужен.
+/robots.txt
+  Cache-Control: public, max-age=3600
+  ! Content-Security-Policy
+
+# Статика.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/css/*
+  Cache-Control: public, max-age=3600
+/js/*
+  Cache-Control: public, max-age=3600
+/img/*
+  Cache-Control: public, max-age=86400
+/favicon.svg
+  Cache-Control: public, max-age=86400
+/favicon-32.png
+  Cache-Control: public, max-age=86400
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400
+
+# Загрузки: отдаём как файлы, а не открываем в браузере.
+/download/*
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/octet-stream
+/download/OrvynSetup-1.3.2.exe
+  Content-Disposition: attachment; filename="OrvynSetup-1.3.2.exe"
+/download/ORVYN-1.3.2.zip
+  ! Content-Type
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="ORVYN-1.3.2.zip"
