@@ -3,9 +3,9 @@ const CONFIG = {
   version: "1.3.4",
   repo: "https://github.com/pes74099-svg/ORVYN",
   url: "download/OrvynSetup-1.3.4.exe",
-  sha256: "b62665c0efe58336c4b24b3d368042cde6fa0c866cf670386a47fcb5099c16b8",
+  sha256: "dc6ee8f0cc712a7b585ff54b5bd0b0db795869d22f380acef8bb6abab690634d",
   portable: "download/ORVYN-1.3.4.zip",
-  portableSha256: "57117b753d5ec2cbe9d1433bc9d3199fbbb15be79e37d779b56d8077db09f7d5",
+  portableSha256: "0a8c3bd210a2f31e1d6d747f6c4e72f4395d6850a98263d9d8e44a285e5a5988",
   size: { ru: "около 10 МБ", en: "about 10 MB" },
   bench: null  /* только реальные замеры: {unit:"МБ", note:{ru:"...",en:"..."}, rows:[{name:"ORVYN",v:0},{name:"Chrome",v:0},{name:"Firefox",v:0}]} */
 };
