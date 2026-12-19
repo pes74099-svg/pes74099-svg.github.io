@@ -1,4 +1,4 @@
-/* ORVYN: анимации сайта. Только классы и CSSOM (style.setProperty), без inline-стилей:
+/* ASTRA: анимации сайта. Только классы и CSSOM (style.setProperty), без inline-стилей:
    подходит под строгий CSP. При prefers-reduced-motion: reduce или ошибке ничего не прячется. */
 (function () {
   "use strict";

@@ -3,31 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ORVYN: браузер для Windows</title>
-<meta name="description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
-<meta name="theme-color" content="#141826">
+<title>ASTRA: спокойный браузер для Windows</title>
+<meta name="description" content="ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Живая новая вкладка со звёздным полем и ASCII-глазом, три темы, вкладки-острова, рабочие пространства и менеджер скриптов.">
+<meta name="theme-color" content="#151412">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://pes74099-svg.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="ORVYN">
+<meta property="og:site_name" content="ASTRA">
 <meta property="og:url" content="https://pes74099-svg.github.io/">
-<meta property="og:title" content="ORVYN: браузер для Windows">
-<meta property="og:description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
-<meta property="og:image" content="img/og-orvyn.png">
+<meta property="og:title" content="ASTRA: спокойный браузер для Windows">
+<meta property="og:description" content="ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Живая новая вкладка, три темы, вкладки-острова, рабочие пространства и менеджер скриптов.">
+<meta property="og:image" content="https://pes74099-svg.github.io/img/og-astra.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Окно браузера ORVYN с новой вкладкой в тёмной теме">
+<meta property="og:image:alt" content="Окно браузера ASTRA с новой вкладкой в тёмной теме">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ORVYN: браузер для Windows">
-<meta name="twitter:description" content="ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.">
-<meta name="twitter:image" content="img/og-orvyn.png">
-<meta name="twitter:image:alt" content="Окно браузера ORVYN с новой вкладкой в тёмной теме">
+<meta name="twitter:title" content="ASTRA: спокойный браузер для Windows">
+<meta name="twitter:description" content="ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Живая новая вкладка, три темы, вкладки-острова и менеджер скриптов.">
+<meta name="twitter:image" content="https://pes74099-svg.github.io/img/og-astra.png">
+<meta name="twitter:image:alt" content="Окно браузера ASTRA с новой вкладкой в тёмной теме">
 <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
@@ -36,33 +36,34 @@
 </head>
 <body>
 <a class="skip" href="#main" data-i="skip">Перейти к содержимому</a>
-<div class="bar" id="bar" aria-hidden="true" inert><a class="logo" href="#top">ORVYN</a><a class="btn" href="#download" data-dl data-i="btn" tabindex="-1">Скачать для Windows</a></div>
+<div class="bar" id="bar" aria-hidden="true" inert><a class="logo" href="#top">ASTRA</a><a class="btn" href="#download" data-dl data-i="btn" tabindex="-1">Скачать для Windows</a></div>
 
 <header class="hero" id="top">
   <canvas id="snow" aria-hidden="true"></canvas>
   <nav>
-    <a class="logo" href="#top">ORVYN</a>
-    <div class="navr"><a class="dl" href="#download" data-i="nav">Скачать</a><div class="lang" role="group" aria-label="Language" data-aria="lang"><button type="button" data-lang="ru" aria-pressed="true">RU</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><div class="menu"><button type="button" id="menubtn" aria-label="Menu" data-aria="menu" aria-expanded="false" aria-controls="menulist"><i></i><i></i><i></i></button><div class="menulist" id="menulist" hidden><a href="#features" data-i="mf">Возможности</a><a href="#news" data-i="nw">Что нового</a><a href="#download" data-i="nav">Скачать</a><a href="#faq" data-i="fh">Вопросы</a><a href="#legal" data-i="ml">Условия и политика данных</a><hr><a href="https://github.com/pes74099-svg/ORVYN" data-repo="" data-i="gith">GitHub</a><a href="https://github.com/pes74099-svg/ORVYN/issues" data-repo="/issues" data-i="bugs">Сообщить об ошибке</a></div></div></div>
+    <a class="logo" href="#top">ASTRA</a>
+    <div class="navr"><a class="dl" href="#download" data-i="nav">Скачать</a><div class="lang" role="group" aria-label="Язык" data-aria="lang"><button type="button" data-lang="ru" aria-pressed="true">RU</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><div class="menu"><button type="button" id="menubtn" aria-label="Меню" data-aria="menu" aria-expanded="false" aria-controls="menulist"><i></i><i></i><i></i></button><div class="menulist" id="menulist" hidden><a href="#features" data-i="mf">Возможности</a><a href="#news" data-i="nw">Что нового</a><a href="#download" data-i="nav">Скачать</a><a href="#faq" data-i="fh">Вопросы</a><a href="#legal" data-i="ml">Условия и политика данных</a><hr><a href="https://github.com/pes74099-svg/ASTRA" data-repo="" data-i="gith">GitHub</a><a href="https://github.com/pes74099-svg/ASTRA/issues" data-repo="/issues" data-i="bugs">Сообщить об ошибке</a></div></div></div>
   </nav>
   <div class="hero-grid">
     <div>
-      <h1 class="rise d1" data-i="h1">Новая вкладка, в которой идёт снег</h1>
-      <p class="lead rise d2" data-i="lead">ORVYN: браузер для Windows на Rust и WebView2. Темы, закладки, панель загрузок и каталог пользовательских скриптов.</p>
+      <h1 class="rise d1" data-i="h1">Спокойный браузер. Живая новая вкладка.</h1>
+      <p class="lead rise d2" data-i="lead">ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Звёздное поле, ASCII-глаз, три темы, вкладки-острова, рабочие пространства и менеджер пользовательских скриптов.</p>
       <div class="cta rise d3">
         <a class="btn" href="#download" data-dl data-i="btn">Скачать для Windows</a>
         <span class="note" data-i="req">Windows 10 и 11, 64-бит</span>
       </div>
     </div>
     <div class="stage">
-      <div class="mock rise d4" id="mock" data-theme="dark" role="group" aria-label="Окно браузера ORVYN с новой вкладкой" data-aria="mock">
+      <div class="mock rise d4" id="mock" data-theme="dark" role="group" aria-label="Окно браузера ASTRA с новой вкладкой" data-aria="mock">
         <div class="m-tabs" role="tablist"><span class="m-tab on" role="tab" tabindex="0" aria-selected="true" aria-controls="mpage" data-view="new" data-i="newtab">Новая вкладка</span><span class="m-tab" role="tab" tabindex="0" aria-selected="false" aria-controls="mpage" data-view="page">example.com</span></div>
         <div class="m-tool"><i class="m-ico"></i><i class="m-ico"></i><i class="m-ico"></i><span class="m-pill" data-i="search">Поиск или адрес сайта</span><i class="m-av"></i></div>
         <div class="m-page" id="mpage" role="tabpanel">
+          <div class="m-brand" aria-hidden="true"><span>✦</span>ASTRA</div>
           <div class="m-search" data-i="search">Поиск или адрес сайта</div>
           <div class="m-tiles">
             <i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i><i class="m-tile"></i>
           </div>
-          <div class="m-doc"><b>Example Domain</b><span data-i="doc">Так выглядит обычная страница внутри ORVYN.</span></div>
+          <div class="m-doc"><b>Example Domain</b><span data-i="doc">Так выглядит обычная страница внутри ASTRA.</span></div>
         </div>
       </div>
       <div class="switch rise d5" role="group" aria-label="Тема окна" data-aria="theme">
@@ -79,24 +80,28 @@
 <section id="features">
   <div class="rows">
     <div class="row">
-      <h2 data-i="r1h">Три темы и два стиля интерфейса</h2>
-      <p data-i="r1p">Тёмная, светлая и AMOLED. Верхняя строка выглядит как в Chrome или как в Firefox, это выбирается в настройках.</p>
+      <h2 data-i="r1h">Живая новая вкладка</h2>
+      <p data-i="r1p">Звёздное поле, ASCII-глаз, часы, поиск и плитки сайтов. Снег и частицы можно выключить, а тема и акцент меняются на лету.</p>
     </div>
     <div class="row">
-      <h2 data-i="r2h">Каталог скриптов Greasy Fork внутри браузера</h2>
-      <p data-i="r2p">Больше 300 скриптов под рукой. Перед установкой браузер показывает, какие права просит скрипт.</p>
+      <h2 data-i="r2h">Три темы и десять акцентов</h2>
+      <p data-i="r2p">Тёмный графит, светлая и AMOLED. Латунь, кость, терракота, шалфей и ещё пять акцентов — под любое настроение.</p>
     </div>
     <div class="row">
-      <h2 data-i="r3h">Зимний набор</h2>
-      <p data-i="r3p">Снег и частицы на новой вкладке и в верхней строке. Это оформление, оно не мешает странице.</p>
+      <h2 data-i="r3h">Вкладки-острова и рабочие пространства</h2>
+      <p data-i="r3p">Цветные группы вкладок, вертикальная панель, превью при наведении, разделённый экран и именованные наборы вкладок для разных занятий.</p>
     </div>
     <div class="row">
-      <h2 data-i="r4h">Закладки, загрузки и меню правой кнопки</h2>
-      <p data-i="r4p">Полоса закладок, панель загрузок со списком и контекстные меню для страниц, ссылок, картинок и полей ввода.</p>
+      <h2 data-i="r4h">Чтение, перевод и мини-плеер</h2>
+      <p data-i="r4p">Режим чтения, список «Читать позже», озвучка, перевод, скорость видео, мини-плеер, QR-код, снимки страницы и области, PDF и MHTML.</p>
     </div>
     <div class="row">
-      <h2 data-i="r5h">Лёгкий установщик</h2>
-      <p data-i="r5p">Около 10 МБ одним файлом. Страницы показывает Microsoft Edge WebView2, он уже есть в Windows 11 и в большинстве Windows 10.</p>
+      <h2 data-i="r5h">Скрипты и пароли</h2>
+      <p data-i="r5p">Каталог пользовательских скриптов Greasy Fork с показом прав, собственный редактор и хранилище паролей с защитой локальным ключом.</p>
+    </div>
+    <div class="row">
+      <h2 data-i="r6h">Две сборки и импорт данных</h2>
+      <p data-i="r6p">Автономный архив или лёгкая версия с .NET 8 Desktop Runtime. Импорт закладок, истории и паролей из других браузеров и очистка данных по категориям.</p>
     </div>
   </div>
 </section>
@@ -105,8 +110,8 @@
   <div class="look-in">
     <div class="look-head">
       <div>
-        <h2 data-i="lh">Как выглядит ORVYN</h2>
-        <p data-i="lp">Настоящие окна браузера: одна новая вкладка в трёх темах.</p>
+        <h2 data-i="lh">Как выглядит ASTRA</h2>
+        <p data-i="lp">Настоящие окна ASTRA 1.0: одна новая вкладка в трёх темах.</p>
       </div>
       <div class="shots" role="group" aria-label="Тема скриншота" data-aria="shottheme">
         <button type="button" data-shot="dark" aria-pressed="true" aria-controls="shotfig" data-i="dark">Тёмная</button>
@@ -115,8 +120,8 @@
       </div>
     </div>
     <figure class="shot" id="shotfig">
-      <img id="shotimg" src="img/screens/dark.webp" srcset="img/screens/dark.webp 1400w, img/screens/dark-2x.webp 1920w" sizes="(max-width: 1120px) 92vw, 1080px" width="1400" height="764" alt="Окно ORVYN 1.3.4 с новой вкладкой в тёмной теме" loading="lazy" decoding="async">
-      <figcaption id="shotcap" aria-live="polite">ORVYN 1.3.4, новая вкладка. Тёмная тема.</figcaption>
+      <img id="shotimg" src="img/screens/dark.png" width="1400" height="900" alt="Окно ASTRA 1.0.0 с новой вкладкой в тёмной теме" loading="lazy" decoding="async">
+      <figcaption id="shotcap" aria-live="polite">ASTRA 1.0.0, новая вкладка. Тёмная тема.</figcaption>
     </figure>
   </div>
 </section>
@@ -125,43 +130,43 @@
   <div class="news-in">
     <div>
       <h2 data-i="nh">Что нового</h2>
-      <p class="news-meta"><span id="newver">1.3.4</span> · <time datetime="2026-12-05" data-i="nd">5 декабря 2026</time></p>
+      <p class="news-meta"><span id="newver">1.0.0</span> · <time datetime="2026-12-19" data-i="nd">19 декабря 2026</time></p>
     </div>
     <ul class="news-list">
-      <li data-i="n1">Маршруты VPN: Tor, WARP и свой прокси с kill switch.</li>
-      <li data-i="n2">Приватность: командная палитра, GPC и очистка трекинговых параметров.</li>
-      <li data-i="n3">Загрузки: пузырёк Chrome и несколько файлов с сайта по настройке.</li>
-      <li data-i="n4">F11: панель выезжает поверх страницы, подвал загрузок больше не обрезается.</li>
+      <li data-i="n1">Первый публичный релиз ASTRA: C# / .NET 8, WPF и WebView2.</li>
+      <li data-i="n2">Вкладки-острова, группы, превью, вертикальная панель, разделённый экран и рабочие пространства.</li>
+      <li data-i="n3">Внутренние страницы и новая вкладка синхронизируются между вкладками: история, закладки, загрузки, чтение и очистка данных.</li>
+      <li data-i="n4">Автономная и лёгкая сборки, каталог скриптов, пароли, импорт данных и 110 автоматических проверок.</li>
     </ul>
   </div>
 </section>
 
 <section class="get" id="download">
   <div class="get-in">
-    <h2 data-i="gh">Скачать ORVYN</h2>
-    <a class="btn" href="download/OrvynSetup-1.3.4.exe" data-dl id="dl" download data-i="btn">Скачать для Windows</a>
-    <p class="note" id="ver">Версия 1.3.4, около 10 МБ</p>
-    <ol class="steps"><li data-i="s1">Скачайте OrvynSetup-1.3.4.exe кнопкой выше.</li><li data-i="s2">По желанию сверьте SHA-256 командой ниже.</li><li data-i="s3">Запустите установщик.</li></ol>
+    <h2 data-i="gh">Скачать ASTRA</h2>
+    <a class="btn" href="download/ASTRA-1.0.0-win-x64-portable.zip" data-dl id="dl" download data-i="btn">Скачать для Windows</a>
+    <p class="note" id="ver">Версия 1.0.0, около 62 МБ</p>
+    <ol class="steps"><li data-i="s1">Скачайте автономный архив ASTRA-1.0.0-win-x64-portable.zip кнопкой выше.</li><li data-i="s2">По желанию сверьте SHA-256 командой ниже.</li><li data-i="s3">Распакуйте архив в любую папку и запустите ASTRA.exe. Установщик не нужен.</li></ol>
 
     <div class="hash">
-      <label for="sha" data-i="hl">Контрольная сумма SHA-256 установщика</label>
-      <div class="hash-box"><code id="sha">ae6e906f92464b1bf779c3c4722081ffc3446a7d771dfce5e8e86530475986a5</code><button type="button" id="copy" data-i="copy" hidden>Скопировать</button></div>
-      <pre>Get-FileHash .\OrvynSetup-1.3.4.exe -Algorithm SHA256</pre>
+      <label for="sha" data-i="hl">Контрольная сумма SHA-256 автономного архива</label>
+      <div class="hash-box"><code id="sha">7b4718108d7f94bcfe7e5ad83b65117c276cdc0ab13b14d4c0a4b547df3d0e8a</code><button type="button" id="copy" data-i="copy" hidden>Скопировать</button></div>
+      <pre>Get-FileHash .\ASTRA-1.0.0-win-x64-portable.zip -Algorithm SHA256</pre>
     </div>
 
-    <p class="alt-dl"><a id="portable" href="download/ORVYN-1.3.4.zip" download data-i="portable">Портативная сборка (ZIP)</a> <span data-i="portablenote">— распакуйте и запустите ORVYN.exe. В архиве также установщик и исходники.</span></p>
-    <p class="alt-hash"><span data-i="phash">SHA-256 архива</span>: <code id="psha">0a6a888ca1998b3e17657f79423bd3b65b12966d333748bfdedc4b07cfd3c35d</code></p>
+    <p class="alt-dl"><a id="portable" href="download/ASTRA-1.0.0-win-x64-lite.zip" download data-i="portable">Лёгкая сборка (ZIP)</a> <span data-i="portablenote">— около 1 МБ; нужен установленный .NET 8 Desktop Runtime (x64). Подходит, если .NET 8 уже есть.</span></p>
+    <p class="alt-hash"><span data-i="phash">SHA-256 лёгкой сборки</span>: <code id="psha">b691814dd59cd05fdc69e42b8a75d5ea143aa727acb05639245c2244cd88b11e</code></p>
 
-    <p class="warn" data-i="warn">Установщик пока не подписан сертификатом издателя, поэтому Windows SmartScreen может показать предупреждение. Сверьте сумму выше с результатом команды: если они совпадают, файл не изменён.</p>
+    <p class="warn" data-i="warn">Сборки пока не подписаны сертификатом издателя, поэтому Windows SmartScreen может предупредить при запуске. Сверьте SHA-256 с результатом команды: если суммы совпадают, файл не изменён. Для работы нужен Microsoft Edge WebView2 Runtime — обычно он уже установлен в Windows 11 и большинстве Windows 10.</p>
   </div>
 </section>
 
 <section id="bench" hidden><div class="bench"><h2 data-i="bh">Расход памяти</h2><div id="benchrows"></div><small id="benchnote"></small></div></section>
-<section id="faq"><div class="rows"><div><h2 data-i="fh">Вопросы</h2><div class="faq"><details><summary data-i="q1">На чём работает ORVYN?</summary><p data-i="a1">Страницы показывает Microsoft Edge WebView2, интерфейс и логика браузера написаны на Rust и HTML.</p></details><details><summary data-i="q2">Почему Windows предупреждает при запуске?</summary><p data-i="a2">Установщик пока не подписан сертификатом издателя.</p></details><details><summary data-i="q3">Где хранятся мои данные?</summary><p data-i="a3">Закладки и настройки лежат в папке профиля ORVYN на вашем компьютере.</p></details><details><summary data-i="q4">Как сообщить об ошибке?</summary><p data-i="a4">Откройте обращение в разделе Issues репозитория на GitHub, ссылка внизу страницы.</p></details></div><div class="faq legal" id="legal"><details><summary data-i="t1">Условия использования</summary><p data-i="ta">ORVYN распространяется бесплатно и как есть, без гарантий.</p></details><details><summary data-i="p1">Политика данных</summary><p data-i="pa">Этот сайт не использует cookie и аналитику. Шрифт Onest загружается с этого сайта, без Google Fonts, поэтому страница не отправляет данные третьим лицам. Выбранный язык хранится только в вашем браузере. Сетевую активность самого ORVYN мы сейчас проверяем, подробное описание появится здесь после проверки.</p></details></div></div></div></section>
+<section id="faq"><div class="rows"><div><h2 data-i="fh">Вопросы</h2><div class="faq"><details><summary data-i="q1">На чём работает ASTRA?</summary><p data-i="a1">Интерфейс написан на C# / .NET 8 и WPF, страницы показывает Microsoft Edge WebView2 (Chromium). В сборке нет Electron и внешних CDN.</p></details><details><summary data-i="q2">Почему Windows предупреждает при запуске?</summary><p data-i="a2">Файлы пока не подписаны сертификатом издателя. Сверьте SHA-256 архива: если сумма совпадает, файл не изменён.</p></details><details><summary data-i="q3">Какая сборка мне нужна?</summary><p data-i="a3">Автономная сборка уже содержит .NET 8 и запускается сразу. Лёгкой сборке (около 1 МБ) нужен установленный .NET 8 Desktop Runtime (x64). В обеих сборках нужен WebView2 Runtime.</p></details><details><summary data-i="q4">Где хранятся мои данные?</summary><p data-i="a4">Настройки, закладки, история, пароли и сессии лежат локально в %APPDATA%\ASTRA. Встроенной телеметрии нет; сетевые запросы идут только при использовании поиска, перевода, фавиконок, каталога скриптов и открытых вами сайтов.</p></details><details><summary data-i="q5">Как сообщить об ошибке?</summary><p data-i="a5">Откройте обращение в разделе Issues репозитория на GitHub — ссылка внизу страницы.</p></details><details><summary data-i="q6">Что случилось с ORVYN?</summary><p data-i="a6">Прежний браузер на Rust остаётся доступен как ASTRA Classic в отдельном репозитории ORVYN. ASTRA — новая реализация на C# / .NET 8, WPF и WebView2.</p></details></div><div class="faq legal" id="legal"><details><summary data-i="t1">Условия использования</summary><p data-i="ta">ASTRA распространяется бесплатно и как есть, без гарантий. Автор не отвечает за потерю данных и другой ущерб от использования программы. Пользовательские скрипты написаны третьими лицами: устанавливая скрипт, вы сами решаете, доверять ли ему.</p></details><details><summary data-i="p1">Политика данных</summary><p data-i="pa">Сайт не использует cookie и аналитику; шрифт Onest загружается с этого сайта, а выбор языка хранится только в вашем браузере. Сам браузер ASTRA хранит профиль локально в %APPDATA%\ASTRA и не содержит встроенной телеметрии. Для перевода, фавиконок и каталога скриптов он обращается к соответствующим интернет-сервисам только при использовании этих функций.</p></details></div></div></div></section>
 </main>
 <footer>
-  <span id="ver2">Версия 1.3.4</span>
-  <span class="fl"><a id="gith" href="https://github.com/pes74099-svg/ORVYN" data-i="gith">GitHub</a><a id="bugs" href="https://github.com/pes74099-svg/ORVYN/issues" data-i="bugs">Сообщить об ошибке</a></span>
+  <span id="ver2">Версия 1.0.0</span>
+  <span class="fl"><a id="gith" href="https://github.com/pes74099-svg/ASTRA" data-i="gith">GitHub</a><a id="bugs" href="https://github.com/pes74099-svg/ASTRA/issues" data-i="bugs">Сообщить об ошибке</a><a id="classic" href="https://github.com/pes74099-svg/ORVYN" data-i="classic">ASTRA Classic (ORVYN)</a></span>
 </footer>
 
 <script src="js/site.js"></script>

@@ -1,6 +1,7 @@
-# ORVYN, Cloudflare Pages. Положить рядом с index.html.
+# ASTRA, Cloudflare Pages. Положить рядом с index.html.
 # CSS и JS вынесены в файлы, Onest загружается с этого сайта. Стоит строгий CSP.
 # В разметке нет style="...", поэтому style-src-attr не нужен.
+# GitHub Pages эти заголовки не применяет; файл нужен для деплоя на Cloudflare Pages.
 
 /*
   X-Content-Type-Options: nosniff
@@ -44,9 +45,11 @@
 /download/*
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: application/octet-stream
-/download/OrvynSetup-1.3.2.exe
-  Content-Disposition: attachment; filename="OrvynSetup-1.3.2.exe"
-/download/ORVYN-1.3.2.zip
+/download/ASTRA-1.0.0-win-x64-portable.zip
   ! Content-Type
   Content-Type: application/zip
-  Content-Disposition: attachment; filename="ORVYN-1.3.2.zip"
+  Content-Disposition: attachment; filename="ASTRA-1.0.0-win-x64-portable.zip"
+/download/ASTRA-1.0.0-win-x64-lite.zip
+  ! Content-Type
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="ASTRA-1.0.0-win-x64-lite.zip"

@@ -1,13 +1,13 @@
-/* Данные релиза 1.3.4 */
+/* Данные релиза 1.0.0 */
 const CONFIG = {
-  version: "1.3.4",
-  repo: "https://github.com/pes74099-svg/ORVYN",
-  url: "download/OrvynSetup-1.3.4.exe",
-  sha256: "dc6ee8f0cc712a7b585ff54b5bd0b0db795869d22f380acef8bb6abab690634d",
-  portable: "download/ORVYN-1.3.4.zip",
-  portableSha256: "0a8c3bd210a2f31e1d6d747f6c4e72f4395d6850a98263d9d8e44a285e5a5988",
-  size: { ru: "около 10 МБ", en: "about 10 MB" },
-  bench: null  /* только реальные замеры: {unit:"МБ", note:{ru:"...",en:"..."}, rows:[{name:"ORVYN",v:0},{name:"Chrome",v:0},{name:"Firefox",v:0}]} */
+  version: "1.0.0",
+  repo: "https://github.com/pes74099-svg/ASTRA",
+  url: "download/ASTRA-1.0.0-win-x64-portable.zip",
+  sha256: "7b4718108d7f94bcfe7e5ad83b65117c276cdc0ab13b14d4c0a4b547df3d0e8a",
+  portable: "download/ASTRA-1.0.0-win-x64-lite.zip",
+  portableSha256: "b691814dd59cd05fdc69e42b8a75d5ea143aa727acb05639245c2244cd88b11e",
+  size: { ru: "около 62 МБ", en: "about 62 MB" },
+  bench: null  /* только реальные замеры: {unit:"МБ", note:{ru:"...",en:"..."}, rows:[{name:"ASTRA",v:0},{name:"Chrome",v:0},{name:"Firefox",v:0}]} */
 };
 
 document.querySelectorAll("[data-dl]").forEach(a => { if (a.id === "dl") a.href = CONFIG.url; });
@@ -16,54 +16,62 @@ document.getElementById("psha").textContent = CONFIG.portableSha256;
 document.getElementById("gith").href = CONFIG.repo;
 document.getElementById("bugs").href = CONFIG.repo + "/issues";
 const TXT = {
- ru:{title:"ORVYN: браузер для Windows",lang:"Язык",menu:"Меню",mock:"Окно браузера ORVYN с новой вкладкой",theme:"Тема окна",desc:"ORVYN: браузер для Windows на Rust и WebView2. Три темы, зимний набор, закладки, панель загрузок и каталог скриптов Greasy Fork.",
-  nav:"Скачать",h1:"Новая вкладка, в которой идёт снег",lead:"ORVYN: браузер для Windows на Rust и WebView2. Темы, закладки, панель загрузок и каталог пользовательских скриптов.",
-  btn:"Скачать для Windows",req:"Windows 10 и 11, 64-бит",newtab:"Новая вкладка",search:"Поиск или адрес сайта",dark:"Тёмная",light:"Светлая",
-  lh:"Как выглядит ORVYN",lp:"Настоящие окна браузера: одна новая вкладка в трёх темах.",shottheme:"Тема скриншота",
-  capdark:"ORVYN 1.3.4, новая вкладка. Тёмная тема.",caplight:"ORVYN 1.3.4, новая вкладка. Светлая тема.",capamoled:"ORVYN 1.3.4, новая вкладка. AMOLED.",
-  altdark:"Окно ORVYN 1.3.4 с новой вкладкой в тёмной теме",altlight:"Окно ORVYN 1.3.4 с новой вкладкой в светлой теме",altamoled:"Окно ORVYN 1.3.4 с новой вкладкой в теме AMOLED",
-  nh:"Что нового",nd:"5 декабря 2026",n1:"Маршруты VPN: Tor, WARP и свой прокси с kill switch.",n2:"Приватность: командная палитра, GPC и очистка трекинговых параметров.",n3:"Загрузки: пузырёк Chrome и несколько файлов с сайта по настройке.",n4:"F11: панель выезжает поверх страницы, подвал загрузок больше не обрезается.",nw:"Что нового",
-  skip:"Перейти к содержимому",ogalt:"Окно браузера ORVYN с новой вкладкой в тёмной теме",ogimg:"img/og-orvyn.png",
-  r1h:"Три темы и два стиля интерфейса",r1p:"Тёмная, светлая и AMOLED. Верхняя строка выглядит как в Chrome или как в Firefox, это выбирается в настройках.",
-  r2h:"Каталог скриптов Greasy Fork внутри браузера",r2p:"Больше 300 скриптов под рукой. Перед установкой браузер показывает, какие права просит скрипт.",
-  r3h:"Зимний набор",r3p:"Снег и частицы на новой вкладке и в верхней строке. Это оформление, оно не мешает странице.",
-  r4h:"Закладки, загрузки и меню правой кнопки",r4p:"Полоса закладок, панель загрузок со списком и контекстные меню для страниц, ссылок, картинок и полей ввода.",
-  gh:"Скачать ORVYN",hl:"Контрольная сумма SHA-256 установщика",portable:"Портативная сборка (ZIP)",portablenote:"— распакуйте и запустите ORVYN.exe. В архиве также установщик и исходники.",phash:"SHA-256 архива",
-  warn:"Установщик пока не подписан сертификатом издателя, поэтому Windows SmartScreen может показать предупреждение. Сверьте сумму выше с результатом команды: если они совпадают, файл не изменён.",
-  copy:"Скопировать",copied:"Скопировано",failed:"Не удалось",ver:"Версия",soon:"Появится вместе с релизом",snow:"Снег",
-  s1:"Скачайте OrvynSetup-1.3.4.exe кнопкой выше.",s2:"По желанию сверьте SHA-256 командой ниже.",s3:"Запустите установщик. Если SmartScreen предупредит, нажмите «Подробнее», затем «Выполнить в любом случае».",
-  fh:"Вопросы",q1:"На чём работает ORVYN?",a1:"Страницы показывает Microsoft Edge WebView2, интерфейс и логика браузера написаны на Rust и HTML.",
-  q2:"Почему Windows предупреждает при запуске?",a2:"Установщик пока не подписан сертификатом издателя. Сверьте контрольную сумму: если она совпадает, файл не изменён.",
-  q3:"Где хранятся мои данные?",a3:"Закладки и настройки лежат в папке профиля ORVYN на вашем компьютере.",
-  q4:"Как сообщить об ошибке?",a4:"Откройте обращение в разделе Issues репозитория на GitHub, ссылка внизу страницы.",
-  t1:"Условия использования",ta:"ORVYN распространяется бесплатно и как есть, без гарантий. Автор не отвечает за потерю данных и другой ущерб от использования программы. Скрипты из каталога Greasy Fork написаны третьими лицами: устанавливая скрипт, вы сами решаете, доверять ли ему.",
-  p1:"Политика данных",pa:"Этот сайт не использует cookie и аналитику. Шрифт Onest загружается с этого сайта, без Google Fonts, поэтому страница не отправляет данные третьим лицам. Выбранный язык хранится только в вашем браузере. Сетевую активность самого ORVYN мы сейчас проверяем, подробное описание появится здесь после проверки.",
-  gith:"GitHub",bugs:"Сообщить об ошибке",
-  doc:"Так выглядит обычная страница внутри ORVYN.",mf:"Возможности",ml:"Условия и политика данных",bh:"Расход памяти",r5h:"Лёгкий установщик",r5p:"Около 10 МБ одним файлом. Страницы показывает Microsoft Edge WebView2, он уже есть в Windows 11 и в большинстве Windows 10."},
- en:{title:"ORVYN: a browser for Windows",lang:"Language",menu:"Menu",mock:"ORVYN browser window with a new tab",theme:"Window theme",desc:"ORVYN is a Windows browser built on Rust and WebView2. Three themes, a winter set, bookmarks, a downloads panel and a Greasy Fork script catalog.",
-  nav:"Download",h1:"A new tab where it snows",lead:"ORVYN is a Windows browser built on Rust and WebView2. Themes, bookmarks, a downloads panel and a catalog of userscripts.",
-  btn:"Download for Windows",req:"Windows 10 and 11, 64-bit",newtab:"New tab",search:"Search or enter address",dark:"Dark",light:"Light",
-  r1h:"Three themes and two interface styles",r1p:"Dark, light and AMOLED. The top bar looks like Chrome or like Firefox, chosen in settings.",
-  r2h:"The Greasy Fork script catalog inside the browser",r2p:"Over 300 scripts at hand. Before installing, the browser shows which permissions a script asks for.",
-  r3h:"Winter set",r3p:"Snow and particles on the new tab and in the top bar. It is decoration and stays out of the page’s way.",
-  r4h:"Bookmarks, downloads and right-click menus",r4p:"A bookmarks bar, a downloads panel with a list, and context menus for pages, links, images and input fields.",
-  lh:"What ORVYN looks like",lp:"Real browser windows: the same new tab in three themes.",shottheme:"Screenshot theme",
-  capdark:"ORVYN 1.3.4, new tab. Dark theme.",caplight:"ORVYN 1.3.4, new tab. Light theme.",capamoled:"ORVYN 1.3.4, new tab. AMOLED.",
-  altdark:"ORVYN 1.3.4 window with a new tab in the dark theme",altlight:"ORVYN 1.3.4 window with a new tab in the light theme",altamoled:"ORVYN 1.3.4 window with a new tab in the AMOLED theme",
-  nh:"What's new",nd:"5 December 2026",n1:"VPN routes: Tor, WARP and a custom proxy with a kill switch.",n2:"Privacy: command palette, GPC and tracking-parameter stripping.",n3:"Downloads: a Chrome bubble and multiple files per site by opt-in.",n4:"F11: the toolbar slides over the page; the downloads footer is no longer clipped.",nw:"What's new",
-  skip:"Skip to content",ogalt:"ORVYN browser window with a new tab in the dark theme",ogimg:"img/og-orvyn-en.png",
-  gh:"Download ORVYN",hl:"SHA-256 checksum of the installer",portable:"Portable build (ZIP)",portablenote:"— unzip and run ORVYN.exe. The archive also includes the installer and source.",phash:"ZIP SHA-256",
-  warn:"The installer is not signed with a publisher certificate yet, so Windows SmartScreen may show a warning. Compare the checksum above with the result of the command: if they match, the file is unchanged.",
-  copy:"Copy",copied:"Copied",failed:"Failed",ver:"Version",soon:"Appears with the release",snow:"Snow",
-  s1:"Download OrvynSetup-1.3.4.exe with the button above.",s2:"If you like, check the SHA-256 with the command below.",s3:"Run the installer. If SmartScreen warns you, click “More info”, then “Run anyway”.",
-  fh:"Questions",q1:"What does ORVYN run on?",a1:"Pages are shown by Microsoft Edge WebView2. The browser’s interface and logic are written in Rust and HTML.",
-  q2:"Why does Windows warn me on launch?",a2:"The installer is not signed with a publisher certificate yet. Check the checksum: if it matches, the file is unchanged.",
-  q3:"Where is my data stored?",a3:"Bookmarks and settings live in the ORVYN profile folder on your computer.",
-  q4:"How do I report a bug?",a4:"Open an issue in the repository’s Issues section on GitHub, the link is at the bottom of the page.",
-  t1:"Terms of use",ta:"ORVYN is distributed free of charge and as is, without warranty. The author is not liable for data loss or other damage from using the program. Scripts in the Greasy Fork catalog are written by third parties: when you install a script, you decide whether to trust it.",
-  p1:"Data policy",pa:"This site uses no cookies and no analytics. The Onest font is served from this site, not Google Fonts, so the page sends no data to third parties. Your language choice is stored only in your browser. We are currently checking the network activity of ORVYN itself; a detailed description will appear here after the check.",
-  gith:"GitHub",bugs:"Report a bug",
-  doc:"This is how an ordinary page looks inside ORVYN.",mf:"Features",ml:"Terms and data policy",bh:"Memory use",r5h:"A light installer",r5p:"About 10 MB in one file. Pages are shown by Microsoft Edge WebView2, which is already part of Windows 11 and most Windows 10 installs."}
+ ru:{title:"ASTRA: спокойный браузер для Windows",lang:"Язык",menu:"Меню",mock:"Окно браузера ASTRA с новой вкладкой",theme:"Тема окна",desc:"ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Живая новая вкладка со звёздным полем и ASCII-глазом, три темы, вкладки-острова, рабочие пространства и менеджер скриптов.",
+  nav:"Скачать",h1:"Спокойный браузер. Живая новая вкладка.",lead:"ASTRA — браузер для Windows на C# / .NET 8, WPF и WebView2. Звёздное поле, ASCII-глаз, три темы, вкладки-острова, рабочие пространства и менеджер пользовательских скриптов.",
+  btn:"Скачать для Windows",req:"Windows 10 и 11, 64-бит",newtab:"Новая вкладка",search:"Поиск или адрес сайта",dark:"Тёмная",light:"Светлая",snow:"Снег",
+  r1h:"Живая новая вкладка",r1p:"Звёздное поле, ASCII-глаз, часы, поиск и плитки сайтов. Снег и частицы можно выключить, а тема и акцент меняются на лету.",
+  r2h:"Три темы и десять акцентов",r2p:"Тёмный графит, светлая и AMOLED. Латунь, кость, терракота, шалфей и ещё пять акцентов — под любое настроение.",
+  r3h:"Вкладки-острова и рабочие пространства",r3p:"Цветные группы вкладок, вертикальная панель, превью при наведении, разделённый экран и именованные наборы вкладок для разных занятий.",
+  r4h:"Чтение, перевод и мини-плеер",r4p:"Режим чтения, список «Читать позже», озвучка, перевод, скорость видео, мини-плеер, QR-код, снимки страницы и области, PDF и MHTML.",
+  r5h:"Скрипты и пароли",r5p:"Каталог пользовательских скриптов Greasy Fork с показом прав, собственный редактор и хранилище паролей с защитой локальным ключом.",
+  r6h:"Две сборки и импорт данных",r6p:"Автономный архив или лёгкая версия с .NET 8 Desktop Runtime. Импорт закладок, истории и паролей из других браузеров и очистка данных по категориям.",
+  lh:"Как выглядит ASTRA",lp:"Настоящие окна ASTRA 1.0: одна новая вкладка в трёх темах.",shottheme:"Тема скриншота",
+  capdark:"ASTRA 1.0.0, новая вкладка. Тёмная тема.",caplight:"ASTRA 1.0.0, новая вкладка. Светлая тема.",capamoled:"ASTRA 1.0.0, новая вкладка. AMOLED.",
+  altdark:"Окно ASTRA 1.0.0 с новой вкладкой в тёмной теме",altlight:"Окно ASTRA 1.0.0 с новой вкладкой в светлой теме",altamoled:"Окно ASTRA 1.0.0 с новой вкладкой в теме AMOLED",
+  nh:"Что нового",nd:"19 декабря 2026",n1:"Первый публичный релиз ASTRA: C# / .NET 8, WPF и WebView2.",n2:"Вкладки-острова, группы, превью, вертикальная панель, разделённый экран и рабочие пространства.",n3:"Внутренние страницы и новая вкладка синхронизируются между вкладками: история, закладки, загрузки, чтение и очистка данных.",n4:"Автономная и лёгкая сборки, каталог скриптов, пароли, импорт данных и 110 автоматических проверок.",nw:"Что нового",
+  skip:"Перейти к содержимому",ogalt:"Окно браузера ASTRA с новой вкладкой в тёмной теме",ogimg:"https://pes74099-svg.github.io/img/og-astra.png",
+  gh:"Скачать ASTRA",hl:"Контрольная сумма SHA-256 автономного архива",portable:"Лёгкая сборка (ZIP)",portablenote:"— около 1 МБ; нужен установленный .NET 8 Desktop Runtime (x64). Подходит, если .NET 8 уже есть.",phash:"SHA-256 лёгкой сборки",
+  warn:"Сборки пока не подписаны сертификатом издателя, поэтому Windows SmartScreen может предупредить при запуске. Сверьте SHA-256 с результатом команды: если суммы совпадают, файл не изменён. Для работы нужен Microsoft Edge WebView2 Runtime — обычно он уже установлен в Windows 11 и большинстве Windows 10.",
+  copy:"Скопировать",copied:"Скопировано",failed:"Не удалось",ver:"Версия",soon:"Появится вместе с релизом",
+  s1:"Скачайте автономный архив ASTRA-1.0.0-win-x64-portable.zip кнопкой выше.",s2:"По желанию сверьте SHA-256 командой ниже.",s3:"Распакуйте архив в любую папку и запустите ASTRA.exe. Установщик не нужен.",
+  fh:"Вопросы",q1:"На чём работает ASTRA?",a1:"Интерфейс написан на C# / .NET 8 и WPF, страницы показывает Microsoft Edge WebView2 (Chromium). В сборке нет Electron и внешних CDN.",
+  q2:"Почему Windows предупреждает при запуске?",a2:"Файлы пока не подписаны сертификатом издателя. Сверьте SHA-256 архива: если сумма совпадает, файл не изменён.",
+  q3:"Какая сборка мне нужна?",a3:"Автономная сборка уже содержит .NET 8 и запускается сразу. Лёгкой сборке (около 1 МБ) нужен установленный .NET 8 Desktop Runtime (x64). В обеих сборках нужен WebView2 Runtime.",
+  q4:"Где хранятся мои данные?",a4:"Настройки, закладки, история, пароли и сессии лежат локально в %APPDATA%\\ASTRA. Встроенной телеметрии нет; сетевые запросы идут только при использовании поиска, перевода, фавиконок, каталога скриптов и открытых вами сайтов.",
+  q5:"Как сообщить об ошибке?",a5:"Откройте обращение в разделе Issues репозитория на GitHub — ссылка внизу страницы.",
+  q6:"Что случилось с ORVYN?",a6:"Прежний браузер на Rust остаётся доступен как ASTRA Classic в отдельном репозитории ORVYN. ASTRA — новая реализация на C# / .NET 8, WPF и WebView2.",
+  t1:"Условия использования",ta:"ASTRA распространяется бесплатно и как есть, без гарантий. Автор не отвечает за потерю данных и другой ущерб от использования программы. Пользовательские скрипты написаны третьими лицами: устанавливая скрипт, вы сами решаете, доверять ли ему.",
+  p1:"Политика данных",pa:"Сайт не использует cookie и аналитику; шрифт Onest загружается с этого сайта, а выбор языка хранится только в вашем браузере. Сам браузер ASTRA хранит профиль локально в %APPDATA%\\ASTRA и не содержит встроенной телеметрии. Для перевода, фавиконок и каталога скриптов он обращается к соответствующим интернет-сервисам только при использовании этих функций.",
+  gith:"GitHub",bugs:"Сообщить об ошибке",classic:"ASTRA Classic (ORVYN)",
+  doc:"Так выглядит обычная страница внутри ASTRA.",mf:"Возможности",ml:"Условия и политика данных",bh:"Расход памяти"},
+ en:{title:"ASTRA: a calm browser for Windows",lang:"Language",menu:"Menu",mock:"ASTRA browser window with a new tab",theme:"Window theme",desc:"ASTRA is a Windows browser built with C# / .NET 8, WPF and WebView2. A living new tab with a starfield and ASCII eye, three themes, tab islands, workspaces and a userscript manager.",
+  nav:"Download",h1:"A calm browser. A living new tab.",lead:"ASTRA is a Windows browser built with C# / .NET 8, WPF and WebView2. A starfield, ASCII eye, three themes, tab islands, workspaces and a userscript manager.",
+  btn:"Download for Windows",req:"Windows 10 & 11, 64-bit",newtab:"New tab",search:"Search or enter address",dark:"Dark",light:"Light",snow:"Snow",
+  r1h:"A living new tab",r1p:"A starfield, ASCII eye, clock, search and site tiles. Snow and particles can be turned off, and the theme and accent change instantly.",
+  r2h:"Three themes and ten accents",r2p:"Dark graphite, light and AMOLED. Brass, bone, terracotta, sage and five more accents for any mood.",
+  r3h:"Tab islands and workspaces",r3p:"Colour tab groups, a vertical sidebar, hover previews, split screen and named tab sets for different activities.",
+  r4h:"Reading, translation and mini-player",r4p:"Reader mode, a Read Later list, read aloud, translation, video speed, mini-player, QR code, page and region screenshots, PDF and MHTML.",
+  r5h:"Scripts and passwords",r5p:"A Greasy Fork userscript catalog with permission prompts, a built-in editor and a password vault protected by a local key.",
+  r6h:"Two builds and data import",r6p:"A self-contained archive or a light build with .NET 8 Desktop Runtime. Import bookmarks, history and passwords from other browsers, and clear data by category.",
+  lh:"What ASTRA looks like",lp:"Real ASTRA 1.0 windows: one new tab in three themes.",shottheme:"Screenshot theme",
+  capdark:"ASTRA 1.0.0, new tab. Dark theme.",caplight:"ASTRA 1.0.0, new tab. Light theme.",capamoled:"ASTRA 1.0.0, new tab. AMOLED.",
+  altdark:"ASTRA 1.0.0 window with a new tab in the dark theme",altlight:"ASTRA 1.0.0 window with a new tab in the light theme",altamoled:"ASTRA 1.0.0 window with a new tab in the AMOLED theme",
+  nh:"What's new",nd:"19 December 2026",n1:"First public release of ASTRA: C# / .NET 8, WPF and WebView2.",n2:"Tab islands, groups, previews, vertical sidebar, split screen and workspaces.",n3:"Internal pages and the new tab stay in sync across tabs: history, bookmarks, downloads, reading list and data clearing.",n4:"Self-contained and light builds, script catalog, passwords, data import and 110 automated checks.",nw:"What's new",
+  skip:"Skip to content",ogalt:"ASTRA browser window with a new tab in the dark theme",ogimg:"https://pes74099-svg.github.io/img/og-astra-en.png",
+  gh:"Download ASTRA",hl:"SHA-256 checksum of the self-contained archive",portable:"Light build (ZIP)",portablenote:"— about 1 MB; requires the .NET 8 Desktop Runtime (x64). A good choice if .NET 8 is already installed.",phash:"Light build SHA-256",
+  warn:"The builds are not signed with a publisher certificate yet, so Windows SmartScreen may warn you on launch. Compare the SHA-256 with the command output: if they match, the file is unchanged. Microsoft Edge WebView2 Runtime is required; it is usually already installed on Windows 11 and most Windows 10 systems.",
+  copy:"Copy",copied:"Copied",failed:"Failed",ver:"Version",soon:"Appears with the release",
+  s1:"Download the self-contained ASTRA-1.0.0-win-x64-portable.zip with the button above.",s2:"If you like, check the SHA-256 with the command below.",s3:"Unzip the archive into any folder and run ASTRA.exe. No installer is needed.",
+  fh:"Questions",q1:"What does ASTRA run on?",a1:"The interface is written in C# / .NET 8 and WPF; pages are shown by Microsoft Edge WebView2 (Chromium). There is no Electron and no external CDN.",
+  q2:"Why does Windows warn me on launch?",a2:"The files are not signed with a publisher certificate yet. Check the archive's SHA-256: if it matches, the file is unchanged.",
+  q3:"Which build do I need?",a3:"The self-contained build already includes .NET 8 and runs straight away. The light build (about 1 MB) requires the .NET 8 Desktop Runtime (x64) to be installed. Both builds need the WebView2 Runtime.",
+  q4:"Where is my data stored?",a4:"Settings, bookmarks, history, passwords and sessions are stored locally in %APPDATA%\\ASTRA. There is no built-in telemetry; network requests happen only when you use search, translation, favicons, the script catalog and the sites you open.",
+  q5:"How do I report a bug?",a5:"Open an issue in the repository’s Issues section on GitHub — the link is at the bottom of the page.",
+  q6:"What happened to ORVYN?",a6:"The former Rust browser remains available as ASTRA Classic in the separate ORVYN repository. ASTRA is a new implementation built with C# / .NET 8, WPF and WebView2.",
+  t1:"Terms of use",ta:"ASTRA is distributed free of charge and as is, without warranty. The author is not liable for data loss or other damage from using the program. Userscripts are written by third parties: when you install a script, you decide whether to trust it.",
+  p1:"Data policy",pa:"This site uses no cookies and no analytics; the Onest font is served from this site, and your language choice is stored only in your browser. The ASTRA browser itself keeps its profile locally in %APPDATA%\\ASTRA and contains no built-in telemetry. For translation, favicons and the script catalog it contacts the relevant online services only when you use those features.",
+  gith:"GitHub",bugs:"Report a bug",classic:"ASTRA Classic (ORVYN)",
+  doc:"This is how an ordinary page looks inside ASTRA.",mf:"Features",ml:"Terms and data policy",bh:"Memory use"}
 };
 let lang = (navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en";
 try { lang = localStorage.getItem("lang") || lang; } catch {}
@@ -73,14 +81,13 @@ copy.hidden = !CONFIG.sha256;
 let shot = "dark";
 const shotimg = document.getElementById("shotimg");
 const SHOTS = {
-  dark: { src: "img/screens/dark.webp", srcset: "img/screens/dark.webp 1400w, img/screens/dark-2x.webp 1920w" },
-  light: { src: "img/screens/light.webp", srcset: "img/screens/light.webp 1400w, img/screens/light-2x.webp 1920w" },
-  amoled: { src: "img/screens/amoled.webp", srcset: "img/screens/amoled.webp 1400w, img/screens/amoled-2x.webp 1920w" }
+  dark: "img/screens/dark.png",
+  light: "img/screens/light.png",
+  amoled: "img/screens/amoled.png"
 };
 function applyShot() {
-  const T = TXT[lang], s = SHOTS[shot];
-  shotimg.src = s.src;
-  shotimg.srcset = s.srcset;
+  const T = TXT[lang];
+  shotimg.src = SHOTS[shot];
   shotimg.alt = T["alt" + shot];
   document.getElementById("shotcap").textContent = T["cap" + shot];
   document.querySelectorAll("[data-shot]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.shot === shot)));
@@ -179,7 +186,7 @@ sb.addEventListener("click", () => { const v = sb.getAttribute("aria-pressed") !
     if (still) draw(0);
   }
   function draw(t) {
-    cx.clearRect(0, 0, W, H); cx.fillStyle = "#eaeefa";
+    cx.clearRect(0, 0, W, H); cx.fillStyle = "#e6d5b3";
     for (const f of flakes) {
       if (!still) {
         f.y += f.v * f.r * .6 + .15; f.x += Math.sin(t / 1800 + f.p) * f.s * .4;
