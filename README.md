@@ -14,11 +14,11 @@
 | `js/site.js` | Язык, темы макета, скриншоты, снег, меню, копирование SHA-256 |
 | `js/animations.js` | Появление блоков, параллакс, прогресс прокрутки (без inline-стилей) |
 | `fonts/` | Onest woff2: кириллица и латиница, variable 400–700, лицензия OFL |
-| `img/screens/` | Реальные скриншоты ASTRA 1.0.0: `dark.png`, `light.png`, `amoled.png` (1400×900) |
+| `img/screens/` | Реальные скриншоты ASTRA 1.1.0: `dark.png`, `light.png`, `amoled.png` (1400×900) |
 | `img/og-astra.png`, `img/og-astra-en.png` | Картинки 1200×630 для Open Graph и Twitter Card, RU и EN |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Иконки ASTRA |
-| `download/ASTRA-1.0.0-win-x64-portable.zip` | Автономная сборка 1.0.0, 65 007 895 байт |
-| `download/ASTRA-1.0.0-win-x64-lite.zip` | Лёгкая сборка 1.0.0, 998 776 байт (нужен .NET 8 Desktop Runtime) |
+| `download/ASTRA-1.1.0-win-x64-portable.zip` | Автономная сборка 1.1.0, 65 287 262 байт |
+| `download/ASTRA-1.1.0-win-x64-lite.zip` | Лёгкая сборка 1.1.0, 1 278 750 байт (нужен .NET 8 Desktop Runtime) |
 | `_headers` | CSP, HSTS, запрет фреймов, кеш и заголовки загрузок для Cloudflare Pages (GitHub Pages его игнорирует) |
 | `_redirects` | Правила Cloudflare Pages: `/README.md` и `/sitemap.xml.template` → 301 на `/` |
 | `robots.txt` | Индексация разрешена, указан `sitemap.xml` |
@@ -29,16 +29,16 @@
 Всё в `js/site.js`, объект `CONFIG`:
 
 ```js
-version: "1.0.0",
+version: "1.1.0",
 repo: "https://github.com/pes74099-svg/ASTRA",
-url: "download/ASTRA-1.0.0-win-x64-portable.zip",
-sha256: "7b4718108d7f94bcfe7e5ad83b65117c276cdc0ab13b14d4c0a4b547df3d0e8a",
-portable: "download/ASTRA-1.0.0-win-x64-lite.zip",
-portableSha256: "b691814dd59cd05fdc69e42b8a75d5ea143aa727acb05639245c2244cd88b11e",
+url: "download/ASTRA-1.1.0-win-x64-portable.zip",
+sha256: "1765c5aaf7e4d5e6a8fb15a8a236c7d929f4131ce9b34b29272a22b66bec5ff3",
+portable: "download/ASTRA-1.1.0-win-x64-lite.zip",
+portableSha256: "3868dade08fd11758aaceb587c3b48853c65a5745b48dac1b667c4c8dce1d39a",
 size: { ru: "около 62 МБ", en: "about 62 MB" }
 ```
 
-Файлы в `download/` совпадают с ассетами релиза `https://github.com/pes74099-svg/ASTRA/releases/tag/v1.0.0`. SHA-256 также лежит в `SHA256SUMS.txt` релиза. Сборки не подписаны сертификатом издателя, поэтому предупреждение SmartScreen на странице оставлено.
+Файлы в `download/` совпадают с ассетами релиза `https://github.com/pes74099-svg/ASTRA/releases/tag/v1.1.0`. SHA-256 также лежит в `SHA256SUMS.txt` релиза. Сборки не подписаны сертификатом издателя, поэтому предупреждение SmartScreen на странице оставлено.
 
 ### Как обновить релиз
 
@@ -82,8 +82,8 @@ npx wrangler pages deploy . --project-name orvyn-browser
 
 ## Проверки (19.12.2026)
 
-- 110 автоматических проверок ASTRA (dev и установленная копия) — 110/110; smoke распакованных `portable` и `lite` архивов — пройден.
-- SHA-256 файлов в `download/` совпадает с `CONFIG` и ассетами GitHub Release.
+- 172 автоматические проверки ASTRA (110 регрессионных + 62 новых, dev-сборка, изолированный офскрин-режим) — 172/172; офскрин-пробник базовых функций (F11, обновление без кэша) — 8/8; smoke распакованных `portable` и `lite` архивов — пройден.
+- SHA-256 файлов в `download/` совпадает с `CONFIG` и ассетами GitHub Release `v1.1.0`.
 - RU/EN: ключи `data-i` и `data-aria` определены, meta и Open Graph обновляются, ссылки и изображения существуют.
 - Макет проверен в headless-браузере на 1440×900, 1366×768 и 390×844: без горизонтальной прокрутки и ошибок консоли.
 
