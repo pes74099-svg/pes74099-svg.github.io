@@ -14,12 +14,12 @@
 | `js/site.js` | Язык, темы макета, скриншоты, снег, меню, копирование SHA-256 |
 | `js/animations.js` | Появление блоков, параллакс, прогресс прокрутки (без inline-стилей) |
 | `fonts/` | Onest woff2: кириллица и латиница, variable 400–700, лицензия OFL |
-| `img/screens/` | Реальные скриншоты новой вкладки ASTRA 1.2.2 (в зрачке — крошечный логотип ASTRA): `dark.png`, `light.png`, `amoled.png` (1400×900) |
+| `img/screens/` | Реальные скриншоты новой вкладки ASTRA 1.2.3 (в зрачке — крошечный логотип ASTRA): `dark.png`, `light.png`, `amoled.png` (1400×900) |
 | `img/og-astra.png`, `img/og-astra-en.png` | Картинки 1200×630 для Open Graph и Twitter Card, RU и EN |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Иконки ASTRA в стиле новой иконки приложения |
-| `download/ASTRA-1.2.2-win-x64-setup.exe` | Установщик 1.2.2 для текущего пользователя, 50 335 529 байт |
-| `download/ASTRA-1.2.2-win-x64-portable.zip` | Автономная сборка 1.2.2, 67 796 802 байт (профиль в `ASTRA-Data` рядом с `ASTRA.exe`) |
-| `download/ASTRA-1.2.2-win-x64-lite.zip` | Лёгкая сборка 1.2.2, 1 542 225 байт (нужен .NET 8 Desktop Runtime) |
+| `download/ASTRA-1.2.3-win-x64-setup.exe` | Установщик 1.2.3 для текущего пользователя, 50 329 821 байт |
+| `download/ASTRA-1.2.3-win-x64-portable.zip` | Автономная сборка 1.2.3, 67 796 934 байт (профиль в `ASTRA-Data` рядом с `ASTRA.exe`) |
+| `download/ASTRA-1.2.3-win-x64-lite.zip` | Лёгкая сборка 1.2.3, 1 542 357 байт (нужен .NET 8 Desktop Runtime) |
 | `_headers` | CSP, HSTS, запрет фреймов, кеш и заголовки загрузок для Cloudflare Pages (GitHub Pages его игнорирует) |
 | `_redirects` | Правила Cloudflare Pages: `/README.md` и `/sitemap.xml.template` → 301 на `/` |
 | `robots.txt` | Индексация разрешена, указан `sitemap.xml` |
@@ -30,18 +30,18 @@
 Всё в `js/site.js`, объект `CONFIG`:
 
 ```js
-version: "1.2.2",
+version: "1.2.3",
 repo: "https://github.com/pes74099-svg/ASTRA",
-url: "download/ASTRA-1.2.2-win-x64-setup.exe",
-sha256: "5077f1850b841ba731bcb5cd1f3302da3a9d2e0d5ba6185f2653444fe1ff1f35",
-portable: "download/ASTRA-1.2.2-win-x64-portable.zip",
-portableSha256: "6a70d2d99f67bd2612bf84fe8907fab36fdcfe6836da04863fe3464ee8bdcfa8",
-lite: "download/ASTRA-1.2.2-win-x64-lite.zip",
-liteSha256: "4eba873a5d4eb60b78aaba513c9e48513461bbed285d4fabfc2ddc18d644655b",
+url: "download/ASTRA-1.2.3-win-x64-setup.exe",
+sha256: "f1db197b75517a06a26b8fd6cf7771bdb741093e40f3a6e3d54847eac72f9445",
+portable: "download/ASTRA-1.2.3-win-x64-portable.zip",
+portableSha256: "9c21c09115c31558ab07a5cda107fac6d2db4d46d406669c7fcfdaec327a4f3f",
+lite: "download/ASTRA-1.2.3-win-x64-lite.zip",
+liteSha256: "4704523ce467a26c58d9799410d979093644bf5ca9196b82f5ddbe76bb2a7ced",
 size: { ru: "около 48 МБ", en: "about 48 MB" }
 ```
 
-Файлы в `download/` совпадают с ассетами релиза `https://github.com/pes74099-svg/ASTRA/releases/tag/v1.2.2` (сборка GitHub Actions). SHA-256 также лежит в `SHA256SUMS.txt` релиза. Сборки не подписаны сертификатом издателя, поэтому предупреждение SmartScreen на странице оставлено; подпись можно включить через секреты репозитория (см. `installer/SIGNING.md` в репозитории ASTRA).
+Файлы в `download/` совпадают с ассетами релиза `https://github.com/pes74099-svg/ASTRA/releases/tag/v1.2.3` (сборка GitHub Actions). SHA-256 также лежит в `SHA256SUMS.txt` релиза. Сборки не подписаны сертификатом издателя, поэтому предупреждение SmartScreen на странице оставлено; подпись можно включить через секреты репозитория (см. `installer/SIGNING.md` в репозитории ASTRA).
 
 ### Как обновить релиз
 
@@ -83,10 +83,10 @@ npx wrangler pages deploy . --project-name orvyn-browser
 - Есть skip-link, фокус-стили, `aria-pressed`, `aria-controls`, `aria-live`; скрытая верхняя панель получает `inert` и `aria-hidden`; интерактивные элементы на телефоне не меньше 44 px.
 - Анимации — только `transform`/`opacity`; при `prefers-reduced-motion` вход отключён, снег рисуется статично и останавливается вне экрана и при скрытой вкладке.
 
-## Проверки (19.12.2026)
+## Проверки (20.12.2026)
 
-- 241 автоматическая проверка ASTRA (110 регрессионных + 62 по приватности и сети + 50 новых в v1.2 + 19 новых в v1.2.2, изолированный офскрин-режим) — 241/241; сборка Release с `TreatWarningsAsErrors` — 0 предупреждений, 0 ошибок; smoke-тесты распакованных GitHub-ассетов portable, lite и установщика (включая полный цикл установки и удаления) — пройдены.
-- SHA-256 файлов в `download/` совпадает с `CONFIG`, `SHA256SUMS.txt` и ассетами GitHub Release `v1.2.2`.
+- 243 автоматические проверки ASTRA (110 регрессионных + 62 по приватности и сети + 50 новых в v1.2 + 19 новых в v1.2.2 + 2 новые в v1.2.3 на ASCII-глаз и следование зрачка за курсором, изолированный офскрин-режим) — 243/243; сборка Release с `TreatWarningsAsErrors` — 0 предупреждений, 0 ошибок; smoke-тесты распакованных GitHub-ассетов portable, lite и установщика (включая полный цикл установки и удаления) — пройдены.
+- SHA-256 файлов в `download/` совпадает с `CONFIG`, `SHA256SUMS.txt` и ассетами GitHub Release `v1.2.3`.
 - RU/EN: ключи `data-i` и `data-aria` определены, meta и Open Graph обновляются, ссылки и изображения существуют.
 - Макет проверен в headless-браузере на 1440×900, 1366×768 и 390×844: без горизонтальной прокрутки и ошибок консоли.
 
