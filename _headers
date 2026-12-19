@@ -45,15 +45,15 @@
 /download/*
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: application/octet-stream
-/download/ASTRA-1.2.0-win-x64-setup.exe
+/download/ASTRA-1.2.1-win-x64-setup.exe
   ! Content-Type
   Content-Type: application/octet-stream
-  Content-Disposition: attachment; filename="ASTRA-1.2.0-win-x64-setup.exe"
-/download/ASTRA-1.2.0-win-x64-portable.zip
+  Content-Disposition: attachment; filename="ASTRA-1.2.1-win-x64-setup.exe"
+/download/ASTRA-1.2.1-win-x64-portable.zip
   ! Content-Type
   Content-Type: application/zip
-  Content-Disposition: attachment; filename="ASTRA-1.2.0-win-x64-portable.zip"
-/download/ASTRA-1.2.0-win-x64-lite.zip
+  Content-Disposition: attachment; filename="ASTRA-1.2.1-win-x64-portable.zip"
+/download/ASTRA-1.2.1-win-x64-lite.zip
   ! Content-Type
   Content-Type: application/zip
-  Content-Disposition: attachment; filename="ASTRA-1.2.0-win-x64-lite.zip"
+  Content-Disposition: attachment; filename="ASTRA-1.2.1-win-x64-lite.zip"
